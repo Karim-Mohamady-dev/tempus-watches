@@ -1,1 +1,176 @@
-{"brand":{"name":"TEMPUS","tagline":"Luxury watches, made for early risers"},"cart":{"browse":"Browse the collection","checkout":"Place demo order","close":"Close cart","continue":"Continue shopping","demoNote":"Demo checkout — no payment, no real order.","emptyText":"Add a watch from the collection and it will appear here.","emptyTitle":"Your cart is empty","orderLabel":"Demo order","placedNote":"Your demo order number is below. You can keep browsing.","placedText":"Thank you — this is a demo, so no watch is on its way and no payment was taken.","placedTitle":"Demo order placed","quantity":"Quantity","remove":"Remove","subtotal":"Subtotal","title":"Your cart"},"collection":{"add":"Add to cart","added":"Added to cart","clearSearch":"Clear search","demoPriceNote":"Demo price","dial":"Dial","emptyText":"Try a different word — for example, blue, leather or gold.","emptyTitle":"No watches match your search","strap":"Strap","sub":"Six watches, six moods of the day. Every dial is hand-finished and every strap is full-grain leather.","title":"The Collection"},"demo":{"banner":"Demo store — no real orders or payments."},"footer":{"about":"TEMPUS makes quiet luxury watches for people who start early and stay calm.","care":"Care & guarantee","contactLabel":"hello@tempus.example","demo":"Demo store — no real orders or payments.","help":"Help","rights":"Original rebuild from a video description. All watches, prices and orders are demo data.","shipping":"Demo delivery","shop":"Shop"},"hero":{"cta":"Shop the collection","dialLabel":"Watch dial showing the selected time","eyebrow":"Est. 2014 — Hand-finished in small batches","note":"Free demo delivery on every order — no payment taken.","secondary":"Our story","sub":"A Tempus on your wrist is a quiet decision: to start before the world wakes, and to wear time beautifully while you do it.","titleA":"EARLY IS","titleB":"A STYLE.","watchLabel":"Tempus Meridian on a brown leather strap, blue dial"},"nav":{"cart":"Cart","closeMenu":"Close menu","collection":"Collection","home":"Home","lang":"عربي","menuCare":"Care & guarantee","menuContact":"Contact","menuCraft":"Craftsmanship","more":"More","searchPlaceholder":"Search watches…","shop":"Shop","story":"Story"},"story":{"craftText":"Every dial is lacquered, polished and checked under daylight and lamplight before it leaves the bench.","craftTitle":"Hand-finished dials","heritageText":"Sapphire glass, a five-year movement guarantee and straps that age beautifully instead of wearing out.","heritageTitle":"Built to be kept","statGuaranteeLabel":"Year movement guarantee","statGuaranteeValue":"5","statWatchesLabel":"Watches in the collection","statWatchesValue":"6","statYearsLabel":"Years of craft","statYearsValue":"12","sub":"No mass production, no noise. Each Tempus is assembled by hand, tested for five days, and only then sent out.","timeText":"From peach dawn to navy night, Tempus is designed to look right in every light — try the slider above.","timeTitle":"A watch that follows the day","title":"Made slowly, worn daily"},"time":{"am":"AM","dawn":"Dawn","dawnText":"Soft peach light. The city is still quiet.","daypartLabel":"Right now it feels like","dusk":"Dusk","duskText":"Golden amber light. Slow down and savour it.","hint":"Drag the slider — the whole site changes colour with the hour, and the watch hands follow.","jumpDawn":"Dawn","jumpDusk":"Dusk","jumpMorning":"Noon","jumpNight":"Night","label":"Time of day","morning":"Morning","morningText":"Warm cream light. The day is wide open.","night":"Night","nightText":"Deep navy calm. Time moves softly after dark.","pm":"PM"},"watches":{"items":{"aurora":{"desc":"A pale dawn dial with a blush strap, made for slow mornings.","dial":"Dawn peach","name":"Tempus Aurora","strap":"Blush leather"},"dune":{"desc":"Sand-coloured dial on a suede strap, light enough to forget you are wearing it.","dial":"Desert sand","name":"Tempus Dune","strap":"Sand suede"},"heritage":{"desc":"Cream dial, chestnut strap and a classic Roman-numeral ring.","dial":"Ivory cream","name":"Tempus Heritage","strap":"Chestnut leather"},"meridian":{"desc":"The signature. Blue dial, brown leather, gold case — the watch from the first reel.","dial":"Midnight blue","name":"Tempus Meridian","strap":"Brown leather"},"nocturne":{"desc":"Dark navy dial, black strap, lume hands that glow after dark.","dial":"Deep navy","name":"Tempus Nocturne","strap":"Black leather"},"solstice":{"desc":"Warm amber dial with a tan strap — golden hour, all day.","dial":"Amber gold","name":"Tempus Solstice","strap":"Tan leather"}}}}
+{
+  "meta": {
+    "title": "TEMPUS — Three hand-wound watches, made in small runs",
+    "description": "TEMPUS makes three hand-wound watches in runs of sixty: a 38mm field watch, a 40mm sector dial and a 36mm dress piece. Specs, movement and enquiry."
+  },
+  "nav": {
+    "links": [
+      "Collection",
+      "The workshop",
+      "Enquire"
+    ],
+    "cta": "Enquire",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "eyebrow": "Run 04 · sixty pieces",
+    "title": "Wound by hand, every morning.",
+    "subtitle": "Three watches, one movement family, sixty of each. We do not chase complications; we make a 38mm case that sits flat on the wrist and a dial you can read across a table.",
+    "specs": [
+      {
+        "label": "Case",
+        "value": "38 mm steel"
+      },
+      {
+        "label": "Movement",
+        "value": "Hand-wound, 42h"
+      },
+      {
+        "label": "Run",
+        "value": "60 pieces"
+      }
+    ],
+    "cta": "See the three",
+    "photoAlt": "A hand-wound watch photographed on a dark surface"
+  },
+  "rail": {
+    "eyebrow": "The run",
+    "title": "Photographed in the workshop, not in a studio",
+    "items": [
+      {
+        "caption": "Case 38, brushed by hand"
+      },
+      {
+        "caption": "Movement 04, assembled in Cairo"
+      },
+      {
+        "caption": "Dial printing, four passes"
+      },
+      {
+        "caption": "The strap bench"
+      }
+    ]
+  },
+  "specs": {
+    "eyebrow": "Specification",
+    "title": "What is inside the case",
+    "rows": [
+      {
+        "label": "Case",
+        "value": "38 mm, 316L steel, brushed and polished"
+      },
+      {
+        "label": "Thickness",
+        "value": "10.4 mm including crystal"
+      },
+      {
+        "label": "Movement",
+        "value": "Hand-wound T-04, 42 hours, 21,600 vph"
+      },
+      {
+        "label": "Crystal",
+        "value": "Domed sapphire, inner anti-reflective"
+      },
+      {
+        "label": "Water resistance",
+        "value": "100 m"
+      },
+      {
+        "label": "Strap",
+        "value": "20 mm, Italian calf, quick release"
+      }
+    ]
+  },
+  "craft": {
+    "eyebrow": "The workshop",
+    "title": "Sixty pieces is what two people can finish properly",
+    "body": "TEMPUS is two watchmakers in Shubra, a lathe and a bench. Cases are brushed by hand, dials are printed in four passes, and each movement is regulated in six positions before it goes into a case.",
+    "body2": "Sixty pieces a run because that is what two people can assemble, regulate and test without rushing the last ten. The next run opens when the previous one ships.",
+    "photoAlt": "A watchmaker at a bench with tools and a movement",
+    "photoAlt2": "Close-up of a watch movement being assembled",
+    "caption": "Assembly bench, Shubra, November 2026"
+  },
+  "lineup": {
+    "eyebrow": "Collection",
+    "title": "Three watches, one case family",
+    "intro": "Prices include VAT and a first service at two years. Each piece is numbered on the caseback.",
+    "items": [
+      {
+        "name": "Field 38",
+        "meta": "Matte black dial · 60 pieces",
+        "detail": "The everyday one. Arabic numerals at twelve and six, lume on the hour markers, and a strap that takes a scratch without looking tired.",
+        "price": "EGP 34,500"
+      },
+      {
+        "name": "Sector 40",
+        "meta": "Cream sector dial · 60 pieces",
+        "detail": "A sector dial printed in four passes with a small seconds at six. Reads like a 1940s instrument, wears like a modern watch.",
+        "price": "EGP 38,900"
+      },
+      {
+        "name": "Dress 36",
+        "meta": "Slate dial · 60 pieces",
+        "detail": "A 36 mm case that disappears under a cuff, thin hands and no date. The one people wear to weddings and then keep wearing.",
+        "price": "EGP 36,200"
+      }
+    ]
+  },
+  "enquire": {
+    "eyebrow": "Enquire",
+    "title": "Ask about run 04",
+    "body": "Tell us which of the three you are considering and where you are. We reply with availability, the exact delivery window and the service terms.",
+    "note": "No deposit is taken through this page."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Which piece, and your city",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Field 38, Cairo",
+    "submit": "Send enquiry",
+    "success": "Enquiry received. We reply within two working days.",
+    "error": "Check the name and email, then send again."
+  },
+  "footer": {
+    "blurb": "TEMPUS is a two-person watch workshop in Cairo making three hand-wound models in runs of sixty.",
+    "columns": [
+      {
+        "title": "Collection",
+        "links": [
+          "Field 38",
+          "Sector 40",
+          "Dress 36"
+        ]
+      },
+      {
+        "title": "Workshop",
+        "links": [
+          "The bench",
+          "Service",
+          "Warranty"
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          "Enquire",
+          "Visit by appointment",
+          "Instagram"
+        ]
+      }
+    ],
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "copyright": "© 2026 TEMPUS, Cairo",
+    "cookieText": "Two values in your browser: language and this notice. No tracking.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page stores the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The enquiry form is a demonstration and discards what you type on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This page is a design demo for a watch workshop. Nothing here sells a watch, takes a deposit or ships anything, and the prices and specifications are illustrative.\n\nThe workshop, staff and serial numbers are part of the demo.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  }
+}
