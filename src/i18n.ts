@@ -91,7 +91,7 @@ export const en = {
     "body": "TEMPUS is two watchmakers in Shubra, a lathe and a bench. Cases are brushed by hand, dials are printed in four passes, and each movement is regulated in six positions before it goes into a case.",
     "body2": "Sixty pieces a run because that is what two people can assemble, regulate and test without rushing the last ten. The next run opens when the previous one ships.",
     "photoAlt": "A watchmaker at a bench with tools and a movement",
-    "photoAlt2": "Close-up of a watch movement being assembled",
+    "photoAlt2": "Macro of a mechanical watch movement",
     "caption": "Assembly bench, Shubra, November 2026"
   },
   "lineup": {
@@ -270,7 +270,7 @@ const ar: Dict = {
     "body": "تمبوس صانعا ساعات في شبرا، ومخرطة، وطاولة عمل. العلب تُصنفر باليد، والأقراص تُطبع على أربع مرات، وكل حركة تُضبط في ستة أوضاع قبل أن تدخل العلبة.",
     "body2": "ستون قطعة في الإصدار لأن هذا ما يستطيع شخصان تجميعه وضبطه واختباره دون استعجال آخر عشر قطع. الإصدار التالي يُفتح عند شحن الحالي.",
     "photoAlt": "صانع ساعات على طاولة العمل بالأدوات والحركة",
-    "photoAlt2": "لقطة قريبة لتجميع حركة ساعة",
+    "photoAlt2": "لقطة ماكرو لحركة ساعة ميكانيكية",
     "caption": "طاولة التجميع، شبرا، نوفمبر ٢٠٢٦"
   },
   "lineup": {
